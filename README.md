@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm Rishu, a AIML engineer.
+I’m currently learning Python.
+
 <!--
 **RishuYadav-dev/RishuYadav-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
